@@ -1,0 +1,9 @@
+{
+  "name": "Asistente Creativo Integral",
+  "description": "Tu asistente personal con IA para planificación, diseño, creatividad general y jardinería. Consulta por voz, video o texto.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
